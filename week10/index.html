@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>BERT vs DistilGPT-2 vs Flan-T5</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eef2f7;
+            margin: 0;
+            padding: 30px;
+        }
+
+        .container {
+            background: white;
+            max-width: 800px;
+            margin: auto;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 0 10px #ccc;
+        }
+
+        h1 {
+            text-align: center;
+            color: #2563eb;
+        }
+
+        h3 {
+            color: #333;
+        }
+
+        input {
+            width: 95%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        button {
+            padding: 12px 20px;
+            background-color: #2563eb;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 10px 5px;
+        }
+
+        button:hover {
+            background-color: #1d4ed8;
+        }
+
+        pre {
+            background: #f1f5f9;
+            padding: 15px;
+            border-radius: 5px;
+            white-space: pre-wrap;
+            overflow-wrap: anywhere;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>BERT vs DistilGPT-2 vs Flan-T5</h1>
+
+    <h3>DSA AI Model Comparison</h3>
+
+    <label>BERT Sentence (Use [MASK])</label>
+    <input type="text" id="bert"
+    value="The data structure that uses LIFO order is a [MASK].">
+
+    <label>Enter Your Question</label>
+    <input type="text" id="question"
+    value="Which data structure uses LIFO order?">
+
+    <label>Context (Optional)</label>
+    <input type="text" id="context"
+    placeholder="Enter additional context">
+
+    <br>
+
+    <button onclick="compare()">Compare Models</button>
+
+    <button onclick="golden()">Run Golden Test</button>
+
+    <h3>Results</h3>
+
+    <pre id="result">Results will appear here...</pre>
+
+</div>
+
+<script>
+
+async function compare() {
+
+    const result = document.getElementById("result");
+
+    result.textContent = "Comparing AI models... Please wait.";
+
+    try {
+
+        const response = await fetch("/compare", {
+            method: "POST",
+
+            headers: {
+                "Content-Type": "application/json"
+            },
+
+            body: JSON.stringify({
+                bert_text: document.getElementById("bert").value,
+                text: document.getElementById("question").value,
+                context: document.getElementById("context").value
+            })
+        });
+
+        if (!response.ok) {
+            throw new Error("Server error: " + response.status);
+        }
+
+        const data = await response.json();
+
+        result.textContent = JSON.stringify(data, null, 2);
+
+    } catch (error) {
+
+        result.textContent = "Error: " + error.message;
+
+    }
+}
+
+
+async function golden() {
+
+    const result = document.getElementById("result");
+
+    result.textContent = "Running Golden Test... Please wait.";
+
+    try {
+
+        const response = await fetch("/golden");
+
+        if (!response.ok) {
+            throw new Error("Server error: " + response.status);
+        }
+
+        const data = await response.json();
+
+        result.textContent = JSON.stringify(data, null, 2);
+
+    } catch (error) {
+
+        result.textContent = "Error: " + error.message;
+
+    }
+}
+
+</script>
+
+</body>
+</html>
