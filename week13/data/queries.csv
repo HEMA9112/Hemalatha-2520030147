@@ -1,0 +1,17 @@
+
+query_id,type,query,relevant
+Q1,programming,What is Python used for?,D1
+Q2,machine_learning,How do computers learn from data?,D2
+Q3,deep_learning,What are neural networks?,D3;D9
+Q4,retrieval,How does TF-IDF measure word importance?,D4
+Q5,retrieval,Explain BM25 document ranking,D5
+Q6,embeddings,How are sentences converted into embeddings?,D6;D15
+Q7,generative_ai,What does Generative AI create?,D7
+Q8,data_science,How is data analyzed using statistics?,D8
+Q9,search,How do search systems find relevant documents?,D10;D13
+Q10,deep_learning,Which technology uses the human brain as inspiration?,D9;D3
+Q11,semantic_search,Find information based on meaning instead of exact words,D12
+Q12,preprocessing,What is tokenization and stop word removal?,D14
+Q13,python_tools,Which libraries help analyze datasets?,D11
+Q14,search_engines,How are web pages ranked by search engines?,D13;D5
+Q15,embeddings,What are numerical representations of sentences?,D15;D6

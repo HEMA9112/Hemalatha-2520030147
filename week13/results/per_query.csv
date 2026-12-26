@@ -1,0 +1,46 @@
+method,query_id,type,query,top3,relevant,ms,P@1,Recall@3,MRR,nDCG@5
+TF-IDF,Q1,programming,What is Python used for?,D1 D11 D9,D1,1.1280000035185367,1,1.0,1.0,1.0
+TF-IDF,Q2,machine_learning,How do computers learn from data?,D2 D8,D2,0.6327000155579299,1,1.0,1.0,1.0
+TF-IDF,Q3,deep_learning,What are neural networks?,D9 D3,D3;D9,0.5613999965135008,1,1.0,1.0,1.0
+TF-IDF,Q4,retrieval,How does TF-IDF measure word importance?,D4,D4,0.5601000157184899,1,1.0,1.0,1.0
+TF-IDF,Q5,retrieval,Explain BM25 document ranking,D5,D5,0.530699995579198,1,1.0,1.0,1.0
+TF-IDF,Q6,embeddings,How are sentences converted into embeddings?,D6 D15,D6;D15,0.5183999892324209,1,1.0,1.0,1.0
+TF-IDF,Q7,generative_ai,What does Generative AI create?,D7,D7,0.42650001705624163,1,1.0,1.0,1.0
+TF-IDF,Q8,data_science,How is data analyzed using statistics?,D8 D2,D8,0.4516999761108309,1,1.0,1.0,1.0
+TF-IDF,Q9,search,How do search systems find relevant documents?,D10 D5 D12,D10;D13,0.42650001705624163,1,0.5,1.0,0.8772153153380493
+TF-IDF,Q10,deep_learning,Which technology uses the human brain as inspiration?,D9 D3 D8,D9;D3,0.4400000034365803,1,1.0,1.0,1.0
+TF-IDF,Q11,semantic_search,Find information based on meaning instead of exact words,D12 D10 D15,D12,0.41980002424679697,1,1.0,1.0,1.0
+TF-IDF,Q12,preprocessing,What is tokenization and stop word removal?,D14 D4,D14,0.42409999878145754,1,1.0,1.0,1.0
+TF-IDF,Q13,python_tools,Which libraries help analyze datasets?,D11 D8,D11,0.3974999999627471,1,1.0,1.0,1.0
+TF-IDF,Q14,search_engines,How are web pages ranked by search engines?,D13 D5 D10,D13;D5,0.40950000402517617,1,1.0,1.0,1.0
+TF-IDF,Q15,embeddings,What are numerical representations of sentences?,D6 D15,D15;D6,0.42230001417919993,1,1.0,1.0,1.0
+BM25,Q1,programming,What is Python used for?,D1 D11 D9,D1,0.07510001887567341,1,1.0,1.0,1.0
+BM25,Q2,machine_learning,How do computers learn from data?,D2 D8,D2,0.05329999839887023,1,1.0,1.0,1.0
+BM25,Q3,deep_learning,What are neural networks?,D3 D9,D3;D9,0.03220001235604286,1,1.0,1.0,1.0
+BM25,Q4,retrieval,How does TF-IDF measure word importance?,D4,D4,0.057600002037361264,1,1.0,1.0,1.0
+BM25,Q5,retrieval,Explain BM25 document ranking,D5,D5,0.021800020476803184,1,1.0,1.0,1.0
+BM25,Q6,embeddings,How are sentences converted into embeddings?,D6 D15,D6;D15,0.022400025045499206,1,1.0,1.0,1.0
+BM25,Q7,generative_ai,What does Generative AI create?,D7,D7,0.0219999928958714,1,1.0,1.0,1.0
+BM25,Q8,data_science,How is data analyzed using statistics?,D8 D2,D8,0.02220002352260053,1,1.0,1.0,1.0
+BM25,Q9,search,How do search systems find relevant documents?,D5 D10 D12,D10;D13,0.042400002712383866,0,0.5,0.5,0.6509209298071326
+BM25,Q10,deep_learning,Which technology uses the human brain as inspiration?,D9 D3 D8,D9;D3,0.03229998401366174,1,1.0,1.0,1.0
+BM25,Q11,semantic_search,Find information based on meaning instead of exact words,D12 D10 D15,D12,0.05120001151226461,1,1.0,1.0,1.0
+BM25,Q12,preprocessing,What is tokenization and stop word removal?,D14 D4,D14,0.031499977922067046,1,1.0,1.0,1.0
+BM25,Q13,python_tools,Which libraries help analyze datasets?,D11 D8,D11,0.04010001430287957,1,1.0,1.0,1.0
+BM25,Q14,search_engines,How are web pages ranked by search engines?,D13 D5 D12,D13;D5,0.048699992476031184,1,1.0,1.0,1.0
+BM25,Q15,embeddings,What are numerical representations of sentences?,D6 D15,D15;D6,0.021599989850074053,1,1.0,1.0,1.0
+SentenceTransformer,Q1,programming,What is Python used for?,D1 D11 D8,D1,41.51999999885447,1,1.0,1.0,1.0
+SentenceTransformer,Q2,machine_learning,How do computers learn from data?,D2 D9 D8,D2,28.648000006796792,1,1.0,1.0,1.0
+SentenceTransformer,Q3,deep_learning,What are neural networks?,D9 D3 D2,D3;D9,138.9422999927774,1,1.0,1.0,1.0
+SentenceTransformer,Q4,retrieval,How does TF-IDF measure word importance?,D4 D12 D15,D4,146.50400000391528,1,1.0,1.0,1.0
+SentenceTransformer,Q5,retrieval,Explain BM25 document ranking,D5 D13 D10,D5,27.256699977442622,1,1.0,1.0,1.0
+SentenceTransformer,Q6,embeddings,How are sentences converted into embeddings?,D6 D15 D7,D6;D15,115.59430000488646,1,1.0,1.0,1.0
+SentenceTransformer,Q7,generative_ai,What does Generative AI create?,D7 D9 D2,D7,32.03500001109205,1,1.0,1.0,1.0
+SentenceTransformer,Q8,data_science,How is data analyzed using statistics?,D8 D11 D2,D8,18.972899997606874,1,1.0,1.0,1.0
+SentenceTransformer,Q9,search,How do search systems find relevant documents?,D10 D12 D5,D10;D13,107.19769998104312,1,0.5,1.0,0.8772153153380493
+SentenceTransformer,Q10,deep_learning,Which technology uses the human brain as inspiration?,D9 D7 D2,D9;D3,103.5470999777317,1,0.5,1.0,0.8772153153380493
+SentenceTransformer,Q11,semantic_search,Find information based on meaning instead of exact words,D12 D4 D10,D12,25.280000001657754,1,1.0,1.0,1.0
+SentenceTransformer,Q12,preprocessing,What is tokenization and stop word removal?,D14 D12 D4,D14,112.85789997782558,1,1.0,1.0,1.0
+SentenceTransformer,Q13,python_tools,Which libraries help analyze datasets?,D11 D8 D2,D11,60.21090000285767,1,1.0,1.0,1.0
+SentenceTransformer,Q14,search_engines,How are web pages ranked by search engines?,D13 D5 D10,D13;D5,113.686000026064,1,1.0,1.0,1.0
+SentenceTransformer,Q15,embeddings,What are numerical representations of sentences?,D15 D6 D3,D15;D6,29.39070001593791,1,1.0,1.0,1.0

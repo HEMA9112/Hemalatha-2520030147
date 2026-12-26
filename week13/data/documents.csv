@@ -1,0 +1,17 @@
+
+doc_id,text
+D1,Python is a programming language used for artificial intelligence and machine learning.
+D2,Machine learning allows computers to learn patterns from data.
+D3,Deep learning uses neural networks to solve complex problems.
+D4,TF-IDF is a technique used in information retrieval to measure word importance.
+D5,BM25 is a ranking algorithm used by search engines to retrieve relevant documents.
+D6,Sentence transformers convert sentences into numerical embeddings.
+D7,Generative AI creates new content such as text images and code.
+D8,Data science uses statistics programming and visualization to analyze data.
+D9,Neural networks are inspired by the human brain and are used in deep learning.
+D10,Information retrieval finds relevant documents based on a user's search query.
+D11,Python libraries such as NumPy and Pandas help process and analyze datasets.
+D12,Semantic search finds information by understanding meaning rather than matching exact keywords.
+D13,Search engines rank web pages based on relevance to a user's query.
+D14,Text preprocessing includes tokenization and removing common stop words.
+D15,Vector embeddings represent words or sentences as numerical vectors.
